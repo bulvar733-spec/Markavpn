@@ -6,7 +6,7 @@
 
 ## Скачать
 
-Скачайте универсальный APK из раздела [Releases](https://github.com/bulvar733-spec/Markavpn/releases/latest).
+Скачайте универсальный APK: [MarkaVPN-2.3.15-universal.apk](https://github.com/bulvar733-spec/Markavpn/raw/refs/heads/main/MarkaVPN-2.3.15-universal.apk)
 
 Последняя встроенная версия клиента: `v2rayNG 2.3.15`.
 
